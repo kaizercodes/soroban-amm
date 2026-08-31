@@ -8,6 +8,8 @@ from stellar_sdk import Keypair, Network, scval
 from stellar_sdk.contract import ContractClient
 from common import format_json, parse_i128, required_env, simulate_contract_call, submit_contract_call
 
+import utils.transport
+import utils.session
 I128_MIN = -(2**127)
 I128_MAX = 2**127 - 1
 
